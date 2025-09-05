@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:navigate_route/home_screen.dart';
+import 'package:navigate_route/detail_screen.dart';
 
 
 void main() {

@@ -17,7 +17,7 @@ class DetailScreen extends StatelessWidget {
           children: <Widget>[
             Text("Item Id: ${args['itemId']}"),
             Text("Detail: ${args['message']}"),
-            const SizedBox(height: 20),
+            //const SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
                 Navigator.pop(context, 'item1 detail returned.');

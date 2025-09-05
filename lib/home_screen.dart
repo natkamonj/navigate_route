@@ -3,7 +3,9 @@ import 'package:navigate_route/detail_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   static const routeName = '/home';
+
   const HomeScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -16,7 +18,7 @@ class HomeScreen extends StatelessWidget {
               onPressed: () async {
                 final result = await Navigator.pushNamed(
                   context,
-                  DetailScreen.routeName, // หรือ routeName ถ้าแก้ชื่อแล้ว
+                  DetailScreen.roteName, // หรือ routeName ถ้าแก้ชื่อแล้ว
                   arguments: {
                     'itemId': '1234',
                     'message': 'Hello from HomeScreen',
@@ -27,7 +29,7 @@ class HomeScreen extends StatelessWidget {
               child: Text('Go to Detail Screen'),
             ),
             ElevatedButton(onPressed: () {}, child: Text('Go to Third Screen')),
-          ]
+          ],
         ),
       ),
     );
